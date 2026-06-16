@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You! ✨</title>
+    <style>
+        /* Mengatur tampilan dasar halaman */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Latar belakang gradasi pastel yang estetik */
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1); 
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #4a4a4a;
+            overflow-x: hidden;
+        }
+
+        /* Wadah utama konten */
+        .container {
+            text-align: center;
+            max-width: 800px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 20px;
+            backdrop-filter: blur(10px); /* Efek kaca blur halus */
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #fb6f92;
+            margin-bottom: 10px;
+            animation: bounce 2s infinite; /* Animasi memantul pelan */
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #6c757d;
+        }
+
+        /* Bagian Galeri Foto PNG Transparan */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .gallery img {
+            max-width: 150px;
+            height: auto;
+            object-fit: contain;
+            /* Animasi transisi halus saat disentuh */
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+            filter: drop-shadow(0px 8px 10px rgba(0,0,0,0.1)); /* Bayangan halus mengikuti bentuk PNG */
+        }
+
+        /* Efek kreatif saat foto di-hover (disentuh kursor) */
+        .gallery img:hover {
+            transform: scale(1.2) rotate(8deg); /* Foto membesar dan miring sedikit */
+        }
+
+        /* Wadah Pemutar Musik Minimalis */
+        .music-box {
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            padding: 15px 25px;
+            border-radius: 50px;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .music-title {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            color: #ff8fab;
+            font-weight: bold;
+        }
+
+        audio {
+            height: 35px;
+            outline: none;
+        }
+
+        /* Animasi tambahan untuk Judul */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Judul halaman -->
+        <h1>Thank You! ✨</h1>
+        <p>Terima kasih banyak ya sudah mampir ke mini page-ku!</p>
+
+        <!-- TEMPAT FOTO-FOTO KAMU -->
+        <div class="gallery">
+            <!-- Ganti "foto1.png", dll dengan nama file foto transparan milikmu yang diupload ke GitHub -->
+            <img src="foto1.png" alt="Creative Element 1">
+            <img src="foto2.png" alt="Creative Element 2">
+            <img src="foto3.png" alt="Creative Element 3">
+        </div>
+
+        <!-- TEMPAT PEMUTAR MUSIK -->
+        <div class="music-box">
+            <div class="music-title">🎵 Press Play for Good Vibes</div>
+            <!-- Ganti "laguku.mp3" dengan nama file lagu yang kamu upload ke GitHub -->
+            <audio controls loop>
+                <source src="laguku.mp3" type="audio/mpeg">
+                Browser kamu tidak mendukung pemutar musik ini.
+            </audio>
+        </div>
+    </div>
+
+</body>
+</html>
